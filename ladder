@@ -1,0 +1,9 @@
+work = input("Enter the Role")
+if work == "web developer":
+    print("Well Come in")
+elif work== "software developer":
+    print("Well come in")
+elif work== "web designer":
+    print("Well come in")
+else:
+    print("yowww Go Away")
