@@ -1,0 +1,8 @@
+output=input("Enter anything")
+match output:
+    case "output1":
+        print("first one")
+    case "output2":
+        print("second output")
+    case _:
+        print("last one")
