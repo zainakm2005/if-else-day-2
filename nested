@@ -1,0 +1,20 @@
+mark = int(input("Enter the mark: "))
+
+if mark >= 0 and mark <= 100:
+
+    print("Valid Mark")
+
+    if mark >= 90:
+        print("Top Class")
+
+    elif mark >= 75:
+        print("Second Class")
+
+    elif mark >= 50:
+        print("Medium")
+
+    else:
+        print("Very Poor")
+
+else:
+    print("Invalid Mark")
